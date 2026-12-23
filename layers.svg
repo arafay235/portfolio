@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 370" stroke-linejoin="round">
+<style>
+@media(prefers-color-scheme:dark){
+ #dots circle{fill:#39505b}
+ .base{stroke:#5d8994}
+ .top{stroke:#9bd7ce}
+ .top use:first-child{fill:#416c73}
+ .top use:nth-child(2){fill:#30565e}
+ .top use:nth-child(3){fill:#1e3b48}
+ .top use:nth-child(4){opacity:.24}
+ .top path{stroke:#87ead6}
+}
+</style>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#bbcfcf"/></pattern>
+<pattern id="grid" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 10 20 0l20 10-20 10Z" stroke="#91bab7" stroke-width=".7" fill="none"/></pattern>
+<path id="tile" d="M0 -72 144 0 0 72 -144 0Z"/>
+<path id="side" d="M-144 0 0 72 144 0v11L0 83l-144-72Z"/>
+<path id="right" d="M144 0v11L0 83V72Z"/>
+<path id="cross" stroke="#628782" d="M-5 0H5M0-5V5"/>
+</defs>
+<path fill="url(#dots)" d="M0 0h460v370H0z"/>
+<g transform="translate(230 180)">
+<path d="M-216-140 216 76M-216 76 216-140M-216-56 216 160M-216 160 216-56M-144-108V115M144-108V115M0-160V165" fill="none" stroke="#74a49e" stroke-dasharray="4 5"/>
+<use href="#cross" x="-192" y="-128"/><use href="#cross" x="192" y="-128"/><use href="#cross" x="-192" y="148"/><use href="#cross" x="192" y="148"/>
+<g class="base" transform="translate(0 74)" stroke="#19414a">
+<use href="#tile" fill="#294b56"/><use href="#side" fill="#193640"/><use href="#right" fill="#112d38"/>
+<path d="M-121 3l70 35m-70-44 81 40m-81-50 112 56" stroke="#7bb2af" fill="none"/>
+</g>
+<g transform="translate(0 6)" stroke="#04766c">
+<use href="#tile" fill="#62d3bb" fill-opacity=".92"/><use href="#side" fill="#2aae98"/><use href="#right" fill="#068477"/>
+<path d="M-110 0 0 55 110 0 0-55Z" stroke="#ecfffb" fill="none"/>
+</g>
+<g class="top" transform="translate(0 -62)" stroke="#36605f">
+<use href="#side" fill="#d1e8e3"/><use href="#right" fill="#a6ccc7"/>
+<use href="#tile" fill="#f7fffd"/><use href="#tile" fill="url(#grid)" opacity=".56"/>
+<path d="M-26-15-56 0l30 15M26-15 56 0 26 15M10-22-10 22" fill="none" stroke="#096e64" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g fill="#f7faf9" stroke="#128276" stroke-width="2"><circle cx="-144" cy="-62" r="4"/><circle cx="144" cy="-62" r="4"/><circle cy="-134" r="4"/></g>
+</g></svg>

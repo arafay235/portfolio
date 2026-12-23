@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Developer portfolio</title>
+<meta name="description" content="Portfolio with interactive projects, certificates and contact details.">
+<link rel="icon" href="mark.svg">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="style.css">
+<script defer src="profile.js"></script>
+<script defer src="projects.js"></script>
+<script defer src="app.js"></script>
+<script defer src="blocks.js"></script>
+<script defer src="portfolio.js"></script>
+</head>
+<body>
+<header>
+<a class="brand" href="#top"><img src="mark.svg" alt="" width="34"><span data-name></span></a>
+<nav id="links" aria-label="Main"><a href="#top">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></nav>
+<div class="tools">
+<button id="theme" aria-label="Dark mode" aria-pressed="false">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+    <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g>
+  </svg>
+</button>
+<a class="github button" id="github"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.3c-3.4.7-4.1-1.5-4.1-1.5-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1 1.9 2.8 1.4 3.5 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-6A4.7 4.7 0 0 1 5.5 8c-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.4 1.3a12 12 0 0 1 6 0c2.4-1.6 3.4-1.3 3.4-1.3.6 1.7.2 3 .1 3.3a4.7 4.7 0 0 1 1.2 3.2c0 4.6-2.8 5.6-5.5 5.9.5.4.8 1.2.8 2.4v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 0Z"/></svg>GitHub ↗</a>
+<button id="menu" aria-controls="links" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+</div>
+</header>
+<main id="home">
+<section class="hero" id="top">
+<div>
+<div class="label" id="role"></div>
+<h1 data-name></h1>
+<p id="intro"></p>
+<div class="actions"><a class="button primary" href="#projects">View projects <span>↓</span></a><a class="button" href="#contact">Get in touch <span>↗</span></a></div>
+</div>
+<img class="layers" src="layers.svg" width="460" height="370" alt="">
+</section>
+<section id="projects">
+<div class="heading"><div><div class="label">Portfolio</div><h2>Selected projects</h2></div><a id="repos"></a></div>
+<div id="cards"></div>
+<div class="collection"><button id="archive" class="button">Project archive</button><div id="logs"></div></div>
+</section>
+<section id="about">
+  <div class="story">
+    <div class="label">Developer profile</div>
+    <h2>About me</h2>
+    <p id="bio"></p>
+    <a class="button" href="#projects">View projects <span>↑</span></a>
+  </div>
+  <div><h3>Tools I use</h3><div id="skills"></div></div>
+</section>
+<section id="certificates">
+  <div class="label">Learning</div>
+  <h2>Certificates</h2>
+  <div id="credentials"></div>
+</section>
+<section id="contact">
+  <div class="story">
+    <div class="label">Contact</div>
+    <h2>Get in touch</h2>
+    <p>Have a project in mind or a question about my work? Send me a message with a few details.</p>
+    <button class="button primary" id="copy" aria-live="polite">Copy email address</button>
+  </div>
+  <div id="social"></div>
+</section>
+</main>
+<main id="detail" hidden></main>
+<footer><span>© <span id="year"></span> <span data-name></span></span><div id="networks"></div><a id="adminLink" href="admin/" hidden>Admin</a><a id="backTop" href="#top">Back to top ↑</a></footer>
+<button id="jump" aria-label="Back to top" hidden>↑</button>
+<dialog id="overlay" aria-labelledby="dialogTitle"><button id="close" aria-label="Close">×</button><h3 id="dialogTitle"></h3><div id="dialogBody"></div></dialog>
+</body>
+</html>
