@@ -50,7 +50,7 @@ const catalog = {
       "description": "A first-person space shooter. Defend Voyager against incoming meteors from Mars to the edge of the solar system.",
       "image": "journey-of-voyager.png",
       "game": true,
-      "url": "https://arafay235.github.io/journey-of-voyager/",
+      "url": "https://arafay.dev/journey-of-voyager/",
       "action": "",
       "repos": [
         {
@@ -103,7 +103,7 @@ const catalog = {
       "description": "A 58-level keyboard game that teaches you to send and read Morse code, then recognize signals by sound and light.",
       "image": "Morse.png",
       "game": true,
-      "url": "https://arafay235.github.io/Morse/",
+      "url": "https://arafay.dev/morse/",
       "action": "",
       "repos": [
         {
