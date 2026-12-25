@@ -10,21 +10,18 @@ const profile = {
     "Git"
   ],
   "github": "arafay235",
+  "linkedin": "https://www.linkedin.com/in/abdul-rafay-9a881a398/",
   "email": "abdulrafaym108@gmail.com",
   "phone": "+92 309 6341191",
-  "linkedin": "https://www.linkedin.com/in/abdul-rafay-9a881a398/",
   "certificates": [
     {
-      "title": "Web Development",
-      "issuer": "Sample certificate",
+      "title": "Appreciation",
+      "issuer": "NUST",
+      "date": "September 2026",
+      "sample": false,
       "show": true,
-      "sample": true
-    },
-    {
-      "title": "JavaScript Essentials",
-      "issuer": "Sample certificate",
-      "show": true,
-      "sample": true
+      "url": "",
+      "image": "media/96096813-0779-4c9f-b676-1f19708e9bd6.jpg"
     }
   ]
 }

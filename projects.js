@@ -1,13 +1,17 @@
 const catalog = {
   "projects": [
     {
+      "id": "mantiq-2",
       "title": "Mantiq 2.0",
+      "show": true,
       "semester": "2nd semester · Group project",
       "description": "A hardware logic simplifier that turns 32 input states into a shorter Boolean expression on an LCD.",
       "image": "mantiq-poster.png",
+      "game": false,
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7460611347232411649/",
       "action": "LinkedIn post",
-      "id": "mantiq-2",
+      "repos": [],
+      "downloads": [],
       "blocks": [
         {
           "type": "heading",
@@ -19,9 +23,9 @@ const catalog = {
         },
         {
           "type": "left",
+          "text": "The prototype combines a physical input panel, shift registers and an Arduino Nano. The registers let the board read 32 inputs through a small number of pins. The LCD shows the resulting expression so you can check it directly on the device.",
           "src": "mantiq-board.png",
-          "alt": "Mantiq prototype with wired breadboards, switches and an LCD",
-          "text": "The prototype combines a physical input panel, shift registers and an Arduino Nano. The registers let the board read 32 inputs through a small number of pins. The LCD shows the resulting expression so you can check it directly on the device."
+          "alt": "Mantiq prototype with wired breadboards, switches and an LCD"
         },
         {
           "type": "heading",
@@ -36,19 +40,25 @@ const catalog = {
           "src": "mantiq-poster.png",
           "alt": "Mantiq 2.0 poster introducing the hardware logic simplifier"
         }
-      ],
-      "show": true,
-      "repos": [],
-      "downloads": []
+      ]
     },
     {
+      "id": "journey-of-voyager",
       "title": "Journey of Voyager",
+      "show": true,
       "semester": "2nd semester",
       "description": "A first-person space shooter. Defend Voyager against incoming meteors from Mars to the edge of the solar system.",
-      "game": true,
       "image": "journey-of-voyager.png",
+      "game": true,
       "url": "https://arafay235.github.io/journey-of-voyager/",
-      "id": "journey-of-voyager",
+      "action": "",
+      "repos": [
+        {
+          "label": "GitHub · Web build",
+          "url": "https://github.com/arafay235/journey-of-voyager"
+        }
+      ],
+      "downloads": [],
       "blocks": [
         {
           "type": "heading",
@@ -83,24 +93,25 @@ const catalog = {
           "type": "text",
           "text": "The game runs on GitHub Pages. The public repository contains the web build. The source code is private."
         }
-      ],
+      ]
+    },
+    {
+      "id": "morse-master",
+      "title": "Morse Master",
       "show": true,
+      "semester": "1st semester",
+      "description": "A 58-level keyboard game that teaches you to send and read Morse code, then recognize signals by sound and light.",
+      "image": "Morse.png",
+      "game": true,
+      "url": "https://arafay235.github.io/Morse/",
+      "action": "",
       "repos": [
         {
           "label": "GitHub · Web build",
-          "url": "https://github.com/arafay235/journey-of-voyager"
+          "url": "https://github.com/arafay235/Morse"
         }
       ],
-      "downloads": []
-    },
-    {
-      "title": "Morse Master",
-      "semester": "1st semester",
-      "description": "A 58-level keyboard game that teaches you to send and read Morse code, then recognize signals by sound and light.",
-      "game": true,
-      "image": "Morse.png",
-      "url": "https://arafay235.github.io/Morse/",
-      "id": "morse-master",
+      "downloads": [],
       "blocks": [
         {
           "type": "heading",
@@ -135,15 +146,7 @@ const catalog = {
           "type": "text",
           "text": "The game runs on GitHub Pages. The public repository contains the web build. The source code is private."
         }
-      ],
-      "show": true,
-      "repos": [
-        {
-          "label": "GitHub · Web build",
-          "url": "https://github.com/arafay235/Morse"
-        }
-      ],
-      "downloads": []
+      ]
     }
   ],
   "timelines": []
